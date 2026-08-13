@@ -1,0 +1,14 @@
+{
+  "show_recommend": {
+    "description": "是否显示重点推荐",
+    "type": "bool",
+    "default": true,
+    "hint": "在完整大事记末尾附加重点推荐与观测提示"
+  },
+  "max_events_per_month": {
+    "description": "每月最多显示事件数（0 不限制）",
+    "type": "int",
+    "default": 0,
+    "hint": "防止消息过长"
+  }
+}

@@ -1,0 +1,25 @@
+# AstrBot 插件元数据
+name: astrbot_plugin_astronomy_notes
+display_name: 艾珀莉亚的天文笔记
+short_desc: 近三个月天文大事记汇总
+desc: |
+  天文笔记插件：汇总近期（未来三个月）的天文大事记，包括流星雨、
+  日月食、行星动态（大距/冲日）、月相等，整理自 SeaSky.org 与 NASA。
+
+  功能：
+  1. /天文大事记 —— 查看未来三个月全部天文大事记；
+  2. /天文大事记 8月 —— 查看指定月份（支持 8月/9月/10月/11月 等）；
+  3. 内置重点推荐与观测提示。
+
+  数据以内置整理为准，随年份可更新。
+version: 1.0.0
+author: 艾珀莉亚
+repo: https://github.com/FionaFaust/astrbot_plugin_astronomy_notes
+astrbot_version: ">=4.16"
+support_platforms:
+  - aiocqhttp
+tags:
+  - astronomy
+  - calendar
+  - notes
+  - 天文
